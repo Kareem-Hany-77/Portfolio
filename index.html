@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kareem Hany - Flutter Mobile Application Developer Portfolio">
+
+  <!-- Website icon (KH bat logo) -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <title>Kareem Hany | Flutter Mobile Application Developer</title>
+
+  <!-- Apply saved theme before paint (prevents a dark/light flash) -->
+  <script>
+    try {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Devicon: brand icons for Flutter, Dart, C++, Python, etc. -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <!-- Arabic font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Background Glow -->
+  <div class="bat-signal-glow"></div>
+
+  <!-- TOP NAVIGATION HEADER -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo">
+        <img src="assets/logo.png" alt="KH logo" class="brand-img">
+        <span class="brand-name" data-i18n="name">Kareem Hany</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#hero" class="nav-link active" data-i18n="nav.home">Home</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="#education" class="nav-link" data-i18n="nav.education">Education</a>
+        <a href="#certifications" class="nav-link" data-i18n="nav.credentials">Credentials</a>
+        <a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a>
+        <a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a>
+        <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a>
+        <a href="#achievements" class="nav-link" data-i18n="nav.achievements">Achievements</a>
+        <a href="#testimonials" class="nav-link" data-i18n="nav.testimonials">Testimonials</a>
+        <!-- Shown only inside the mobile menu -->
+        <a href="#contact" class="btn btn-primary nav-contact-mobile">
+          <i class="fa-solid fa-envelope"></i> <span data-i18n="nav.contact">Contact</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn lang-btn" id="langToggle" aria-label="Switch language" title="English / العربية">
+          <i class="fa-solid fa-globe"></i> <span id="langLabel">EN</span>
+        </button>
+        <button class="icon-btn theme-btn" id="themeToggle" aria-label="Toggle dark / light mode" title="Dark / Light">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <a href="#contact" class="btn btn-primary nav-contact">
+          <i class="fa-solid fa-envelope"></i> <span data-i18n="nav.contact">Contact</span>
+        </a>
+        <button class="mobile-nav-toggle" id="menuToggle" aria-label="Toggle Navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <div class="main-container">
+
+    <!-- 1. HOME -->
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <span class="hero-subtitle" data-i18n="hero.badge">WELCOME TO MY WORLD</span>
+        <h1 class="hero-title">
+          <span data-i18n="hero.hi">Hi, I'm</span> <span class="highlight-gold" data-i18n="name">Kareem Hany</span><br>
+          <span data-i18n="hero.a">a</span> <span class="typing-text">Flutter Developer</span>
+        </h1>
+        <p class="hero-description" data-i18n="hero.desc">
+          Innovating at the intersection of Flutter & AI—blending the precision of clean code with creative engineering to build fast, beautiful, cross-platform apps.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary btn-lg">
+            <span data-i18n="btn.work">View Work</span> <i class="fa-solid fa-arrow-down"></i>
+          </a>
+          <a href="assets/Kareem_Hany_CV.pdf" download="Kareem_Hany_CV.pdf" class="btn btn-outline btn-lg">
+            <span data-i18n="btn.cv">Download CV</span> <i class="fa-solid fa-file-arrow-down"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <div class="image-frame">
+          <img src="assets/profile.jpg" alt="Kareem Hany" class="hero-img">
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- 2. ABOUT -->
+    <section id="about" class="section">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="about.title">About Me</h2>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="summary-text">
+        <p data-i18n="about.p1">Turning ideas and app designs into polished, production-ready mobile software.</p>
+        <p data-i18n="about.p2">Flutter Developer and AI student specializing in cross-platform mobile apps, clean responsive interfaces, and the solid logic behind them, from API integration and state management to algorithmic problem solving.</p>
+        <p data-i18n="about.p3">My Edge: I build my foundations on practical, verified learning, combining hands-on Flutter & Dart training at DEPI, core computer science and AI studies at Fayoum University, and certified courses in Flutter, Git, and Figma design from Simplilearn and Google on Coursera.</p>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <i class="fa-solid fa-graduation-cap info-icon"></i>
+          <div>
+            <span class="info-label" data-i18n="about.degree">Degree</span>
+            <span class="info-value" data-i18n="about.degreeV">Bachelor's in Computer Science & AI</span>
+            <span class="info-sub">(2024–2028)</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <i class="fa-solid fa-university info-icon"></i>
+          <div>
+            <span class="info-label" data-i18n="about.uni">University</span>
+            <span class="info-value" data-i18n="about.uniV">Fayoum University</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <i class="fa-solid fa-location-dot info-icon"></i>
+          <div>
+            <span class="info-label" data-i18n="about.loc">Location</span>
+            <span class="info-value" data-i18n="about.locV">Al Fayyum, Egypt</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <i class="fa-solid fa-language info-icon"></i>
+          <div>
+            <span class="info-label" data-i18n="about.lang">Languages</span>
+            <span class="info-value" data-i18n="about.langV">Arabic (Native), English (B2)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- 3. EDUCATION -->
+    <section id="education" class="section">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="edu.title">Education</h2>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-role" data-i18n="edu.degree">Bachelor's in Computer Science & Artificial Intelligence</h3>
+              <span class="timeline-date">2024 – 2028</span>
+            </div>
+            <p class="timeline-company" data-i18n="about.uniV">Fayoum University</p>
+            <p class="timeline-desc" data-i18n="edu.desc">Studying the foundations of computing and AI, including programming, data structures, algorithms, object-oriented design, and intelligent systems.</p>
+            <div class="tags-container edu-tags">
+              <span class="tag" data-i18n="sk.ds">Data Structures</span>
+              <span class="tag" data-i18n="sk.algo">Algorithms</span>
+              <span class="tag" data-i18n="sk.oop">Object-Oriented Programming (OOP)</span>
+              <span class="tag" data-i18n="edu.ai">Artificial Intelligence</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- 4. CREDENTIALS -->
+    <section id="certifications" class="section">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="cert.title">Credentials & Certifications</h2>
+        <div class="gold-bar"></div>
+      </div>
+
+      <div class="timeline">
+        <!-- DEPI -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content interactive-cert">
+            <div class="timeline-header">
+              <h3 class="timeline-role">Digital Egypt Pioneers Initiative (DEPI)</h3>
+              <span class="timeline-date">2026</span>
+            </div>
+            <p class="timeline-company" data-i18n="cert.depiRole">Mobile Application Developer</p>
+            <p class="timeline-desc" data-i18n="cert.depi">Comprehensive government initiative training focused on building production-ready mobile apps with Flutter & Dart.</p>
+          </div>
+        </div>
+
+        <!-- Advanced Git Concepts -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <a href="https://www.simplilearn.com/skillup-certificate-landing?token=eyJjb3Vyc2VfaWQiOiI2ODMwIiwiY2VydGlmaWNhdGVfdXJsIjoiaHR0cHM6XC9cL2NlcnRpZmljYXRlcy5zaW1wbGljZG4ubmV0XC9zaGFyZVwvMTA1ODk2NzRfMTA5MzA1MDlfMTc4NjUxNzQ5Njc2My5wbmciLCJ1c2VybmFtZSI6IkthcmVlbSBIYW55In0%3D&utm_source=shared-certificate&utm_medium=lms&utm_campaign=shared-certificate-promotion&referrer=https%3A%2F%2Flms.simplilearn.com%2Fcourses%2F10132%2FAdvanced-Git-Concepts%2Fcertificate%2Fdownload-skillup&%24web_only=true&_branch_match_id=1615660120518000255&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXL87MLcjJ1EssKNDLyczL1k%2FVTzTPqUo2KsqtME2yrytKTUstKsrMS49PKsovL04tsvUBqkpN8cwDAEos9qZBAAAA" target="_blank" rel="noopener" class="timeline-content interactive-cert has-cert-img">
+            <img src="assets/certifications/git_concept.png" alt="Advanced Git Concepts certificate" class="cert-img" loading="lazy">
+            <div class="cert-text">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Advanced Git Concepts</h3>
+                <div class="cert-meta"><span class="timeline-date">2026</span><i class="fa-solid fa-arrow-up-right-from-square cert-link-icon"></i></div>
+              </div>
+              <p class="timeline-company">Simplilearn</p>
+              <p class="timeline-desc" data-i18n="cert.git">Advanced version control techniques, branching strategies, rebasing, merge conflict resolution, and collaborative GitHub workflows.</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Intro to Flutter -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <a href="https://www.simplilearn.com/skillup-certificate-landing?token=eyJjb3Vyc2VfaWQiOiIyMjk3IiwiY2VydGlmaWNhdGVfdXJsIjoiaHR0cHM6XC9cL2NlcnRpZmljYXRlcy5zaW1wbGljZG4ubmV0XC9zaGFyZVwvMTA1ODk0OTRfMTA5MzA1MDlfMTc4NjUwNTg3NzQwNi5wbmciLCJ1c2VybmFtZSI6IkthcmVlbSBIYW55In0%3D&utm_source=shared-certificate&utm_medium=lms&utm_campaign=shared-certificate-promotion&referrer=https%3A%2F%2Flms.simplilearn.com%2Fcourses%2F4951%2FIntroduction-to-Flutter-Course-Online%2Fcertificate%2Fdownload-skillup&%24web_only=true&_branch_match_id=1615660120518000255&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXL87MLcjJ1EssKNDLyczL1k%2FVd82siHIxcrIoN02yrytKTUstKsrMS49PKsovL04tsvUBqkpN8cwDAPKtfI1BAAAA" target="_blank" rel="noopener" class="timeline-content interactive-cert has-cert-img">
+            <img src="assets/certifications/flutter.png" alt="Introduction to Flutter certificate" class="cert-img" loading="lazy">
+            <div class="cert-text">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Introduction to Flutter</h3>
+                <div class="cert-meta"><span class="timeline-date">2026</span><i class="fa-solid fa-arrow-up-right-from-square cert-link-icon"></i></div>
+              </div>
+              <p class="timeline-company">Simplilearn</p>
+              <p class="timeline-desc" data-i18n="cert.flutter">Mastered basic cross-platform mobile concepts, widget tree structuring, state management, and basic UI navigation.</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Figma -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <a href="https://www.coursera.org/account/accomplishments/verify/Y1DMD9OMS03G" target="_blank" rel="noopener" class="timeline-content interactive-cert has-cert-img">
+            <img src="assets/certifications/figma.png" alt="Create Digital Wireframes with Figma certificate" class="cert-img" loading="lazy">
+            <div class="cert-text">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Create Digital Wireframes with Figma</h3>
+                <div class="cert-meta"><span class="timeline-date">2026</span><i class="fa-solid fa-arrow-up-right-from-square cert-link-icon"></i></div>
+              </div>
+              <p class="timeline-company">Coursera / Google</p>
+              <p class="timeline-desc" data-i18n="cert.figma">Learned wireframing, prototyping, user-centered design concepts, and developer handoff workflows.</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- WordPress -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <a href="https://www.coursera.org/account/accomplishments/verify/VSLCC1MTPNPG" target="_blank" rel="noopener" class="timeline-content interactive-cert has-cert-img">
+            <img src="assets/certifications/wordpress.png" alt="Build a Free Website with WordPress certificate" class="cert-img" loading="lazy">
+            <div class="cert-text">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Build a Free Website with WordPress</h3>
+                <div class="cert-meta"><span class="timeline-date">2025</span><i class="fa-solid fa-arrow-up-right-from-square cert-link-icon"></i></div>
+              </div>
+              <p class="timeline-company">Coursera</p>
+              <p class="timeline-desc" data-i18n="cert.wp">Learned site architecture, content management system administration, theme customization, and plugin integrations.</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Canva Public Speaking -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <a href="https://www.coursera.org/account/accomplishments/verify/ASQ3JON7XSN8" target="_blank" rel="noopener" class="timeline-content interactive-cert has-cert-img">
+            <img src="assets/certifications/public_speaking.png" alt="Public Speaking with Canva certificate" class="cert-img" loading="lazy">
+            <div class="cert-text">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Public Speaking with Canva</h3>
+                <div class="cert-meta"><span class="timeline-date">2025</span><i class="fa-solid fa-arrow-up-right-from-square cert-link-icon"></i></div>
+              </div>
+              <p class="timeline-company">Coursera</p>
+              <p class="timeline-desc" data-i18n="cert.canva">Trained on designing professional visual presentations and delivering effective technical speeches confidently.</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Communication Skills -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <a href="https://www.simplilearn.com/skillup-certificate-landing?token=eyJjb3Vyc2VfaWQiOiI1NTA5IiwiY2VydGlmaWNhdGVfdXJsIjoiaHR0cHM6XC9cL2NlcnRpZmljYXRlcy5zaW1wbGljZG4ubmV0XC9zaGFyZVwvMTA1ODkzMjJfMTA5MzA1MDlfMTc4NjUwMDE5NzY0Ny5wbmciLCJ1c2Vynam1ZW50IjoiaHR0cHM6XC9cL2NlcnRpZmljYXRlcy5zaW1wbGljZG4ubmV0XC9zaGFyZVwvMTA1ODkzMjJfMTA5MzA1MDlfMTc4NjUwMDE5NzY0Ny5wbmciLCJ1c2VybmFtZSI6IkthcmVlbSBIYW55In0%3D&utm_source=shared-certificate&utm_medium=lms&utm_campaign=shared-certificate-promotion&referrer=https%3A%2F%2Flms.simplilearn.com%2Fcourses%2F8552%2FCommunication-Skills-Course%2Fcertificate%2Fdownload-skillup&%24web_only=true&_branch_match_id=1615660120518000255&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXL87MLcjJ1EssKNDLyczL1k%2FVL%2FMIMjNwCjQsN02yrytKTUstKsrMS49PKsovL04tsvUBqkpN8cwDAKGIF0NBAAAA" target="_blank" rel="noopener" class="timeline-content interactive-cert has-cert-img">
+            <img src="assets/certifications/communication_skills.png" alt="Communication Skills certificate" class="cert-img" loading="lazy">
+            <div class="cert-text">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Communication Skills</h3>
+                <div class="cert-meta"><span class="timeline-date">2025</span><i class="fa-solid fa-arrow-up-right-from-square cert-link-icon"></i></div>
+              </div>
+              <p class="timeline-company">Simplilearn</p>
+              <p class="timeline-desc" data-i18n="cert.comm">Focused on active listening, collaborative team dynamics, professional writing, and workplace problem-solving.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- 5. SKILLS (icon on every skill) -->
+    <section id="skills" class="section">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="skills.title">Skills & Expertise</h2>
+        <div class="gold-bar"></div>
+      </div>
+
+      <div class="skills-wrapper">
+        <div class="skill-category">
+          <h3 class="category-title"><i class="fa-solid fa-mobile-screen"></i> <span data-i18n="skills.mobile">Mobile Development</span></h3>
+          <div class="tags-container">
+            <span class="tag"><i class="devicon-flutter-plain colored"></i> Flutter</span>
+            <span class="tag"><i class="devicon-dart-plain colored"></i> Dart</span>
+            <span class="tag"><i class="fa-solid fa-table-columns"></i> <span data-i18n="sk.responsive">Responsive UI</span></span>
+            <span class="tag"><i class="fa-solid fa-plug"></i> <span data-i18n="sk.api">API Integration</span></span>
+            <span class="tag"><i class="fa-solid fa-diagram-project"></i> <span data-i18n="sk.state">State Management</span></span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="category-title"><i class="fa-solid fa-code"></i> <span data-i18n="skills.prog">Programming & Languages</span></h3>
+          <div class="tags-container">
+            <span class="tag"><i class="devicon-cplusplus-plain colored"></i> C++</span>
+            <span class="tag"><i class="devicon-python-plain colored"></i> Python</span>
+            <span class="tag"><i class="devicon-dart-plain colored"></i> Dart</span>
+            <span class="tag"><i class="fa-solid fa-database sk-db"></i> SQL</span>
+            <span class="tag"><i class="devicon-html5-plain colored"></i> HTML</span>
+            <span class="tag"><i class="devicon-css3-plain colored"></i> CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="category-title"><i class="fa-solid fa-brain"></i> <span data-i18n="skills.core">Core CS Concepts</span></h3>
+          <div class="tags-container">
+            <span class="tag"><i class="fa-solid fa-cubes"></i> <span data-i18n="sk.oop">Object-Oriented Programming (OOP)</span></span>
+            <span class="tag"><i class="fa-solid fa-sitemap"></i> <span data-i18n="sk.ds">Data Structures</span></span>
+            <span class="tag"><i class="fa-solid fa-code-branch"></i> <span data-i18n="sk.algo">Algorithms</span></span>
+            <span class="tag"><i class="fa-solid fa-puzzle-piece"></i> <span data-i18n="sk.problem">Problem Solving</span></span>
+            <span class="tag"><i class="fa-solid fa-chess"></i> <span data-i18n="sk.minimax">Minimax Algorithm</span></span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="category-title"><i class="fa-solid fa-wrench"></i> <span data-i18n="skills.tools">Developer Tools</span></h3>
+          <div class="tags-container">
+            <span class="tag"><i class="devicon-git-plain colored"></i> Git</span>
+            <span class="tag"><i class="devicon-github-original"></i> GitHub</span>
+            <span class="tag"><i class="devicon-figma-plain colored"></i> Figma</span>
+            <span class="tag"><i class="devicon-vscode-plain colored"></i> VS Code</span>
+            <span class="tag"><i class="devicon-visualstudio-plain colored"></i> Visual Studio</span>
+            <span class="tag"><i class="devicon-pycharm-plain colored"></i> PyCharm</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- 6. EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="exp.title">Experience & Training</h2>
+        <div class="gold-bar"></div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-role" data-i18n="exp.role">Mobile Application Developer (Trainee)</h3>
+              <span class="timeline-date" data-i18n="exp.date">July 2026 – Present</span>
+            </div>
+            <p class="timeline-company">Digital Egypt Pioneers Initiative (DEPI)</p>
+            <p class="timeline-desc" data-i18n="exp.desc">Gained hands-on experience in cross-platform mobile application development using Flutter and Dart, building responsive UIs, integrating APIs, and managing state efficiently.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- 7. SERVICES -->
+    <section id="services" class="section">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="srv.title">Services</h2>
+        <div class="gold-bar"></div>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <i class="fa-solid fa-mobile-screen-button service-icon"></i>
+          <h3 data-i18n="srv.1t">Flutter Mobile Apps</h3>
+          <p data-i18n="srv.1d">Cross-platform Android & iOS applications built with Flutter and Dart, with clean, responsive interfaces.</p>
+        </div>
+        <div class="service-card">
+          <i class="fa-solid fa-pen-ruler service-icon"></i>
+          <h3 data-i18n="srv.2t">UI/UX Wireframing</h3>
+          <p data-i18n="srv.2d">Wireframes and interactive prototypes designed in Figma, ready for developer handoff.</p>
+        </div>
+        <div class="service-card">
+          <i class="fa-solid fa-globe service-icon"></i>
+          <h3 data-i18n="srv.3t">Front-End Websites</h3>
+          <p data-i18n="srv.3d">Responsive, good-looking websites built with HTML and CSS, from landing pages to larger projects.</p>
+        </div>
+        <div class="service-card">
+          <i class="fa-solid fa-robot service-icon"></i>
+          <h3 data-i18n="srv.4t">Algorithms & Game Logic</h3>
+          <p data-i18n="srv.4d">Problem solving with C++ and Python, including AI-based games using the Minimax algorithm.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- 8. PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="proj.title">Portfolio Projects</h2>
+        <div class="gold-bar"></div>
+      </div>
+
+      <div class="projects-grid">
+        <a href="https://lnkd.in/p/eERR2ue8" target="_blank" rel="noopener" class="project-card">
+          <div class="project-img-wrapper"><img src="assets/projects/hayah.png" alt="Translation App Thumbnail" class="project-img"></div>
+          <div class="project-body">
+            <div class="project-header">
+              <i class="fa-solid fa-folder-open"></i>
+              <div class="project-meta"><span class="project-date">Dec 2026</span><i class="fa-solid fa-arrow-up-right-from-square external-link-icon"></i></div>
+            </div>
+            <h3 class="project-title">HayaH – Graduation Project</h3>
+            <p class="project-desc" data-i18n="proj.1">A collaborative mobile application developed as part of the DEPI Mobile Development track, built by a four-member team and preparing for its upcoming market launch.</p>
+            <div class="project-tags"><span>Flutter</span><span>Dart</span><span>UI/UX</span></div>
+          </div>
+        </a>
+
+        <a href="https://lnkd.in/p/eMrdfVcP" target="_blank" rel="noopener" class="project-card">
+          <div class="project-img-wrapper"><img src="assets/projects/discover_egypt.jpg" alt="Student Management System Thumbnail" class="project-img"></div>
+          <div class="project-body">
+            <div class="project-header">
+              <i class="fa-solid fa-folder-open"></i>
+              <div class="project-meta"><span class="project-date">Oct 2026</span><i class="fa-solid fa-arrow-up-right-from-square external-link-icon"></i></div>
+            </div>
+            <h3 class="project-title">Discover Egypt</h3>
+            <p class="project-desc" data-i18n="proj.2">A Flutter-based tourism application showcasing Egypt’s destinations and attractions through an interactive, user-friendly experience.</p>
+            <div class="project-tags"><span>Dart</span><span>OOP</span></div>
+          </div>
+        </a>
+
+        <a href="https://github.com/Kareem-Hany-77/Translation-App" target="_blank" rel="noopener" class="project-card">
+          <div class="project-img-wrapper"><img src="assets/projects/translation_app.png" alt="Translation App Thumbnail" class="project-img"></div>
+          <div class="project-body">
+            <div class="project-header">
+              <i class="fa-solid fa-folder-open"></i>
+              <div class="project-meta"><span class="project-date">Sep 2026</span><i class="fa-solid fa-arrow-up-right-from-square external-link-icon"></i></div>
+            </div>
+            <h3 class="project-title">Translation App</h3>
+            <p class="project-desc" data-i18n="proj.1">A Spanish vocabulary learning app built with Flutter, featuring categorized words.</p>
+            <div class="project-tags"><span>Flutter</span><span>Dart</span><span>UI/UX</span></div>
+          </div>
+        </a>
+
+        <a href="https://github.com/Kareem-Hany-77/Student-Management-System" target="_blank" rel="noopener" class="project-card">
+          <div class="project-img-wrapper"><img src="assets/projects/student_management_thumbnail.png" alt="Student Management System Thumbnail" class="project-img"></div>
+          <div class="project-body">
+            <div class="project-header">
+              <i class="fa-solid fa-folder-open"></i>
+              <div class="project-meta"><span class="project-date">May 2026</span><i class="fa-solid fa-arrow-up-right-from-square external-link-icon"></i></div>
+            </div>
+            <h3 class="project-title">Student Management System</h3>
+            <p class="project-desc" data-i18n="proj.2">Developed a command-line student management system using Dart and OOP concepts.</p>
+            <div class="project-tags"><span>Dart</span><span>OOP</span></div>
+          </div>
+        </a>
+
+        <a href="https://github.com/Kareem-Hany-77/Food-Recipes-Website" target="_blank" rel="noopener" class="project-card">
+          <div class="project-img-wrapper"><img src="assets/projects/food_recipes.png" alt="Food Recipes Thumbnail" class="project-img"></div>
+          <div class="project-body">
+            <div class="project-header">
+              <i class="fa-solid fa-folder-open"></i>
+              <div class="project-meta"><span class="project-date">Sep 2025</span><i class="fa-solid fa-arrow-up-right-from-square external-link-icon"></i></div>
+            </div>
+            <h3 class="project-title">Food Recipes Website</h3>
+            <p class="project-desc" data-i18n="proj.3">Built a large front-end project for displaying and organizing food recipes.</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span></div>
+          </div>
+        </a>
+
+        <a href="https://github.com/Kareem-Hany-77/Text-Encoder-and-Decoder" target="_blank" rel="noopener" class="project-card">
+          <div class="project-img-wrapper"><img src="assets/projects/letter_symbol_thumbnail.png" alt="Text Encryptor Thumbnail" class="project-img"></div>
+          <div class="project-body">
+            <div class="project-header">
+              <i class="fa-solid fa-folder-open"></i>
+              <div class="project-meta"><span class="project-date">Aug 2025</span><i class="fa-solid fa-arrow-up-right-from-square external-link-icon"></i></div>
+            </div>
+            <h3 class="project-title">Text Encryptor</h3>
+            <p class="project-desc" data-i18n="proj.4">Developed a text encryption application for transforming text into an encoded format.</p>
+            <div class="project-tags"><span>C++</span><span>Algorithms</span></div>
+          </div>
+        </a>
+
+        <a href="https://github.com/Kareem-Hany-77/Turtle-Racing-Game" target="_blank" rel="noopener" class="project-card">
+          <div class="project-img-wrapper"><img src="assets/projects/turtle_racing_thumbnail.png" alt="Turtle Racing Game Thumbnail" class="project-img"></div>
+          <div class="project-body">
+            <div class="project-header">
+              <i class="fa-solid fa-folder-open"></i>
+              <div class="project-meta"><span class="project-date">May 2025</span><i class="fa-solid fa-arrow-up-right-from-square external-link-icon"></i></div>
+            </div>
+            <h3 class="project-title">Turtle Racing Game</h3>
+            <p class="project-desc" data-i18n="proj.5">Developed an interactive racing game using Python and game logic.</p>
+            <div class="project-tags"><span>Python</span><span>Game Logic</span></div>
+          </div>
+        </a>
+
+        <a href="https://github.com/Kareem-Hany-77/Tic-Tac-Toe-Game" target="_blank" rel="noopener" class="project-card">
+          <div class="project-img-wrapper"><img src="assets/projects/tictactoe_thumbnail.png" alt="AI Tic-Tac-Toe Thumbnail" class="project-img"></div>
+          <div class="project-body">
+            <div class="project-header">
+              <i class="fa-solid fa-folder-open"></i>
+              <div class="project-meta"><span class="project-date">Jan 2025</span><i class="fa-solid fa-arrow-up-right-from-square external-link-icon"></i></div>
+            </div>
+            <h3 class="project-title">AI Tic-Tac-Toe</h3>
+            <p class="project-desc" data-i18n="proj.6">Built an AI-based Tic-Tac-Toe game using the Minimax algorithm.</p>
+            <div class="project-tags"><span>C++</span><span>Minimax AI</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- 9. ACHIEVEMENTS -->
+    <section id="achievements" class="section">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="ach.title">Achievements</h2>
+        <div class="gold-bar"></div>
+      </div>
+
+      <div class="achv-grid">
+        <div class="achv-card">
+          <i class="fa-solid fa-folder-open achv-icon"></i>
+          <span class="achv-number">8</span>
+          <span class="achv-label" data-i18n="ach.1">Projects Completed</span>
+        </div>
+        <div class="achv-card">
+          <i class="fa-solid fa-certificate achv-icon"></i>
+          <span class="achv-number">7</span>
+          <span class="achv-label" data-i18n="ach.2">Certifications Earned</span>
+        </div>
+        <div class="achv-card">
+          <i class="fa-solid fa-rocket achv-icon"></i>
+          <span class="achv-number">DEPI</span>
+          <span class="achv-label" data-i18n="ach.3">Selected for the Digital Egypt Pioneers Initiative</span>
+        </div>
+        <div class="achv-card">
+          <i class="fa-solid fa-chess achv-icon"></i>
+          <span class="achv-number">AI</span>
+          <span class="achv-label" data-i18n="ach.4">Built a Minimax-powered game AI</span>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- 10. TESTIMONIALS -->
+    <!-- SAMPLE TEXT: edit the quotes, names and roles below (keep one .testi-card block per testimonial). -->
+    <section id="testimonials" class="section">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="testi.title">Testimonials</h2>
+        <div class="gold-bar"></div>
+      </div>
+
+      <div class="testi-grid">
+        <div class="testi-card">
+          <i class="fa-solid fa-quote-left testi-quote"></i>
+          <p class="testi-text" data-i18n="testi.1">Kareem picks things up fast and always follows through. His Flutter apps are clean, well organized, and he keeps improving every week.</p>
+          <div class="testi-author">
+            <i class="fa-solid fa-circle-user"></i>
+            <div>
+              <strong data-i18n="testi.n1">Training Mentor</strong>
+              <span data-i18n="testi.r1">Digital Egypt Pioneers Initiative (DEPI)</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <i class="fa-solid fa-quote-left testi-quote"></i>
+          <p class="testi-text" data-i18n="testi.2">Great teammate to work with. He explains his ideas clearly, helps others when they get stuck, and delivers on time.</p>
+          <div class="testi-author">
+            <i class="fa-solid fa-circle-user"></i>
+            <div>
+              <strong data-i18n="testi.n2">Classmate</strong>
+              <span data-i18n="testi.r2">Fayoum University</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <i class="fa-solid fa-quote-left testi-quote"></i>
+          <p class="testi-text" data-i18n="testi.3">His projects show real curiosity, from the Minimax game AI to his mobile apps. He turns ideas into working software.</p>
+          <div class="testi-author">
+            <i class="fa-solid fa-circle-user"></i>
+            <div>
+              <strong data-i18n="testi.n3">Project Collaborator</strong>
+              <span data-i18n="testi.r3">Software Projects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- CONTACT (target of the navbar Contact button) -->
+    <section id="contact" class="section">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="contact.title">Get In Touch</h2>
+        <div class="gold-bar"></div>
+      </div>
+
+      <div class="contact-grid">
+        <a href="mailto:kareem.2006.net@gmail.com" class="contact-card">
+          <i class="fa-solid fa-envelope"></i>
+          <h3 data-i18n="contact.email">Email</h3>
+          <p dir="ltr">kareem.2006.net@gmail.com</p>
+        </a>
+        <a href="tel:01000865911" class="contact-card">
+          <i class="fa-solid fa-phone"></i>
+          <h3 data-i18n="contact.phone">Phone</h3>
+          <p dir="ltr">01000865911</p>
+        </a>
+        <a href="https://wa.me/201000865911" target="_blank" rel="noopener" class="contact-card">
+          <i class="fa-brands fa-whatsapp"></i>
+          <h3 data-i18n="contact.wa">WhatsApp</h3>
+          <p data-i18n="contact.chat">Chat with me</p>
+        </a>
+        <a href="https://linkedin.com/in/kareem-hany-608670387" target="_blank" rel="noopener" class="contact-card">
+          <i class="fa-brands fa-linkedin-in"></i>
+          <h3 data-i18n="contact.li">LinkedIn</h3>
+          <p data-i18n="name">Kareem Hany</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <h3 class="footer-title" data-i18n="footer.find">Find me on freelance platforms</h3>
+      <div class="footer-links">
+    <a href="https://khamsat.com/user/kareem_77h" target="_blank" rel="noopener" class="plat-link"><span class="plat-icon"><img src="assets/icons/khamsat.jpg" alt="Khamsat logo" loading="lazy"></span><span>Khamsat</span></a>
+    <a href="https://mostaql.com/u/Kareem_77h" target="_blank" rel="noopener" class="plat-link"><span class="plat-icon"><img src="assets/icons/mostaql.png" alt="Mostaql logo" loading="lazy"></span><span>Mostaql</span></a>
+    <a href="https://www.upwork.com/freelancers/~018a260f95e0aa5851" target="_blank" rel="noopener" class="plat-link"><span class="plat-icon"><img src="assets/icons/upwork.png" alt="Upwork logo" loading="lazy"></span><span>Upwork</span></a>
+    <a href="https://nafezly.com/u/Kareem_77h" target="_blank" rel="noopener" class="plat-link"><span class="plat-icon"><img src="assets/icons/nafezly.png" alt="Nafezly logo" loading="lazy"></span><span>Nafezly</span></a>
+    <a href="https://kafiil.com/u/Kareem_77h" target="_blank" rel="noopener" class="plat-link"><span class="plat-icon"><img src="assets/icons/kafiil.png" alt="Kafiil logo" loading="lazy"></span><span>Kafiil</span></a>
+    <a href="https://www.peopleperhour.com/freelancer/kareem-hany-flutter-developer-zxmvxxna" target="_blank" rel="noopener" class="plat-link"><span class="plat-icon"><img src="assets/icons/peopleperhour.png" alt="PeoplePerHour logo" loading="lazy"></span><span>PeoplePerHour</span></a>
+  </div>
+      <p class="footer-copy">&copy; 2026 <span data-i18n="name">Kareem Hany</span>. <span data-i18n="footer.rights">All rights reserved.</span></p>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
